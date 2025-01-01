@@ -9,7 +9,9 @@ Step 1: Learning basic network concepts
 Introduction to Networking
 Learn Networking Basics for Hacking
 کتاب Network Basics for Hackers
+
 ![Steps to learn hacking in 2025](https://www.darianet.com/wp-content/uploads/2024/11/3-8.jpg)
+
 Second step: learning a programming language
 داشتن پیش زمینه ای در کد نویسی (برنامه‌نویسی) در هکینگ ضروری است، زیرا بیشتر آسیب‌پذیری‌ها در کد وب‌سایت‌ها و اپلیکیشن‌ها رخ می‌دهند. پایتون گزینه‌ای عالی برای شروع است چون ساده است و در امنیت سایبری کاربرد زیادی دارد.
 
